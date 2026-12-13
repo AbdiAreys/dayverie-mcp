@@ -35,7 +35,9 @@ Ask things like "what's new today?", "what did my AI brief say on Tuesday?" or "
 
 ## Pricing
 
-Free for 1 brief for 14 days, then $9 a month or $90 a year for up to 3 briefs. See [dayverie.com](https://dayverie.com).
+Try one brief free for 3 days. A card is required, but the trial does not automatically charge or subscribe you.
+Basic is $9 a month or $90 a year for up to 3 briefs. Pro is $19 a month or $190 a year for up to 5 briefs.
+See [Dayverie pricing](https://dayverie.com/pricing/).
 
 ## Support
 
